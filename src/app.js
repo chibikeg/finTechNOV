@@ -6,6 +6,7 @@ const errorHandler = require("../middlewares/errorHandling");
 const authRoutes = require("../routes/auth.routes");
 const walletRoutes = require("../routes/wallet.routes")
 const budgetRoutes = require("../routes/budget.routes")
+const expenseRoutes = require("../routes/expense.routes")
 
 app.use(cors());
 app.use(express.json());
@@ -16,6 +17,7 @@ app.use(loggerMiddleware);
 app.use("/api/auth", authRoutes);
 app.use("/api/wallet", walletRoutes);
 app.use("/api/budget", budgetRoutes);
+app.use("/api/expense", expenseRoutes)
 
 
 //Welcome route
